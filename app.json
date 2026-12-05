@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "مزاد البيك للطيور",
+    "slug": "albaik-birds-auction",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.albaikbirds.auction",
+      "versionCode": 1,
+      "permissions": ["CAMERA", "READ_MEDIA_IMAGES", "READ_MEDIA_VIDEO"]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "يحتاج التطبيق إلى الوصول إلى الصور والفيديوهات لإضافة إعلانات الطيور.",
+          "cameraPermission": "يحتاج التطبيق إلى الكاميرا لتصوير الطيور.",
+          "microphonePermission": "يحتاج التطبيق إلى الميكروفون لتسجيل الفيديو."
+        }
+      ]
+    ]
+  }
+}
